@@ -17,7 +17,7 @@ voices = engine.getProperty('voices')      # Get available voices
 engine.setProperty('voice', voices[0].id)  # Select default voice
 
 # ===================== GEMINI AI SETUP =======================
-genai.configure(api_key="AIzaSyDnqnKxDyiyDuZeueyGOspT-vwQ9VzadUQ")
+genai.configure(api_key="api")
 model = genai.GenerativeModel("gemini-2.0-flash")
 
 # ===================== TTS FUNCTION =======================
